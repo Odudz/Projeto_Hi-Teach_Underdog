@@ -40,3 +40,7 @@ For the complete documentation, select your preferred language
 - [Documentação em Português](./README_pt.md)
 - [Documentation in English](./README_en.md)
 - [Live Demo (InfinityFree)](https://hi-teach.infinityfreeapp.com/index.php)
+
+<p align="center">
+  Developed by Arcanjowz, leonardoe10, LSantos007, Mati-Limas and Odudz
+</p>

@@ -76,7 +76,7 @@ que conteúdos proibidos sejam postados e garantir a legitimidade dos professore
 1. **Clone ou extrai o projeto na pasta do servidor local**
 2. **Inicie o Apache e o MySQL/MariaDB no seu ambiente local**
 3. **Configure o banco de dados**
-     * Rodar o script hi_teach.sql para fazer a configuração local e criação do banco de dados
+     * Rodar o script config/hi_teach.sql para fazer a configuração local e criação do banco de dados
 4. **Abra no navegador**
      * OBS: a URL pode variar de acordo com sua organização de pastas
 

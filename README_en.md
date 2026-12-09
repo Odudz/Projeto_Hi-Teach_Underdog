@@ -36,3 +36,42 @@ It provides students with a complete learning platform where they can watch clas
 - **Database:** MySQL
 - **Live Streaming:** [Jitsi/JaaS or meet.jit.si]
 - **Hosting:** InfinityFree
+
+## Features by Role
+
+### Student
+* **Courses and Virtual Classroom:** Browses subjects and courses, enrolls in them, watches video lessons, and tracks their progress within each course.
+* **Materials and Assignments:** Downloads supporting materials and submits answers to the assigned activities.
+* **Content Evaluation:** Can rate teachers and the lessons given.
+* **Live Class Participation:** Joins live classes created by teachers and can interact during them.
+* **Forum and Social Network:** Creates topics and replies in the forums, sends private messages, manages friendships or blocks, and can view the status of other profiles.
+
+### Teacher
+* **Courses:** Manages their courses, creates new classes/content, organizes lessons, and publishes supporting materials in the virtual classroom.
+* **Assignments and Grading:** Creates and edits assignments (with an optional deadline) and grades student submissions with a score and feedback.
+* **Live Classes:** Creates and hosts live broadcasts.
+* **Forum and Community:** Opens discussion topics in the forums and interacts with students and other users.
+* **Access to the teacher dashboard**
+
+### Moderator
+* **Reports:** Filters and reviews reports by category, views the context of the post/topic, attachments, and the author's history, and resolves cases (keeping or removing the content).
+* **Sanctions and Auditing:** Applies or revokes bans and mutes (for 1, 7, 30, or 90 days).
+* **Content and Live Management:** Monitors ongoing live streams, can end broadcasts if necessary, and manages subjects, courses, and topics in the moderation panel.
+* **Access to the administration panel**
+
+
+## Running Locally
+
+### Prerequisites
+* **PHP 8+** with the **OpenSSL** extension enabled (required for signing JWT tokens in live classes).
+* **MySQL** or **MariaDB** with `utf8mb4` support.
+* A local web server (e.g., **XAMPP**).
+
+### Step by Step
+
+1. **Clone or extract the project into the local server's folder**
+2. **Start Apache and MySQL/MariaDB in your local environment**
+3. **Set up the database**
+   * run the config/hi_teach.sql script, which sets up the database and local environment
+4. **Open it in your browser**
+   * NOTE: the URL may vary depending on how your folders are organized

@@ -11,7 +11,7 @@
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
-  <img alt="Jitsi" src="https://img.shields.io/badge/Jitsi-%231D76DB.svg?style=for-the-badge&logo=jitsi&logoColor=white">
+  <img alt="Jitsi" src="https://img.shields.io/badge/Jitsi-1D76DB?style=for-the-badge&logo=jitsi&logoColor=white">
 </p>
 
 <p align="center">

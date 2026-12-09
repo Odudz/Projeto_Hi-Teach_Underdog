@@ -39,3 +39,45 @@ que conteúdos proibidos sejam postados e garantir a legitimidade dos professore
 - **Banco de dados:** MySQL
 - **Transmissões ao vivo:** [Jitsi/JaaS ou meet.jit.si]
 - **Hospedagem:** InfinityFree
+
+
+## Funcionalidades por Perfil
+
+### Aluno 
+* **Cursos e Sala Virtual:** Explora matérias e cursos, realizar matrículas, assiste às videoaulas e acompanha seu progresso dentro de cada curso
+* **Materiais e Atividades:** Baixa materiais de apoio e envia respostas para as atividades propostas
+* **Avaliação dos conteúdos:** Pode avaliar os professores e as aulas realizadas
+* **Participar de aulas ao vivo:** Participa de aulas ao vivo criadas por professores podendo interagir durante as mesmas
+* **Fórum e Rede Social:** Criam tópicos e respostas nos fóruns, envio de mensagens privadas, gerencia amizades ou bloqueios e pode ver o status de outros perfis
+
+### Professor 
+* **Cursos:** Gerencia seus cursos, cria novas turmas/conteúdos, organiza aulas e publica materiais de apoio na sala virtual.
+* **Atividades e Correções:** Cria e edita atividades (com prazo opcional) e corrige as entregas dos alunos com nota e feedback.
+* **Aulas ao Vivo:** Cria e conduz transmissões ao vivo.
+* **Fórum e Comunidade:** Abre tópicos de discussão nos fóruns e interage com alunos e demais usuários.
+* **Acesso ao painel de professor**
+
+### Moderador
+* **Denúncias:** Filtra e analisa denúncias por categoria, visualiza o contexto do post/tópico, anexos e histórico do autor, e resolve ocorrências (mantendo ou removendo o conteúdo).
+* **Sanções e Auditoria:** Aplica ou revoga banimentos e silenciamentos (de 1, 7, 30 ou 90 dias)
+* **Gestão de Conteúdo e Lives:** Acompanha lives em andamento, pode encerrar transmissões se necessário e gerencia matérias, cursos e tópicos no painel de moderação.
+* **Acesso ao painel de administração**
+
+
+## Como Rodar localmente
+
+### Pré-requisitos
+* **PHP 8+** com a extensão **OpenSSL** habilitada (necessária para assinatura de tokens JWT nas aulas ao vivo).
+* **MySQL** ou **MariaDB** com suporte a `utf8mb4`.
+* Servidor web local (Ex: **XAMPP**)
+
+### Passo a Passo
+
+1. **Clone ou extrai o projeto na pasta do servidor local**
+2. **Inicie o Apache e o MySQL/MariaDB no seu ambiente local**
+3. **Configure o banco de dados**
+     * Rodar o script hi_teach.sql para fazer a configuração local e criação do banco de dados
+4. **Abra no navegador**
+     * OBS: a URL pode variar de acordo com sua organização de pastas
+
+

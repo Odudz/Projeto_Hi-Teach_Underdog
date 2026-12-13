@@ -87,3 +87,6 @@ Além disso, integramos elementos de rede social, permitindo personalizar o perf
      * OBS: a URL pode variar de acordo com sua organização de pastas
 
 
+<p align="center">
+  Desenvolvido por Arcanjowz, leonardoe10, LSantos007, Mati-Limas and Odudz
+</p>

@@ -80,3 +80,7 @@ We also added "social media" features, allowing users to customize their profile
    * run the config/hi_teach.sql script, which sets up the database and local environment
 4. **Open it in your browser**
    * NOTE: the URL may vary depending on how your folders are organized
+
+<p align="center">
+  Developed by Arcanjowz, leonardoe10, LSantos007, Mati-Limas and Odudz
+</p>

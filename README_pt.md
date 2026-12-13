@@ -32,6 +32,12 @@ que conteúdos proibidos sejam postados e garantir a legitimidade dos professore
 
 **Acesso:** https://hi-teach.infinityfreeapp.com (hospedagem prevista até out/2027)
 
+### Criação e Diferenciais 
+
+A criação do Hi-Teach surgiu como um desafio da equipe para desenvolver um site completo, funcional e diferente das plataformas tradicionais de ensino online. Nosso objetivo foi construir um espaço que centralizasse o aprendizado, reunindo aulas, discussões entre alunos e professores e materiais complementares (recursos que costumam faltar na maioria dos sites do gênero).
+
+Além disso, integramos elementos de rede social, permitindo personalizar o perfil, conectar-se com outros usuários e trocar mensagens de texto. Com isso, buscamos incentivar uma comunidade de estudo mais próxima e colaborativa.
+
 ## Tecnologias
 
 - **Back-end:** PHP

@@ -29,6 +29,11 @@ It provides students with a complete learning platform where they can watch clas
 
 **Live Demo:** https://hi-teach.infinityfreeapp.com (hosted through Oct/2027)
 
+### Creation and Differentiators
+
+The creation of Hi-Teach started as a team challenge to build a complete, functional website that stands out from traditional online learning platforms. Our goal was to create a centralized learning hub that brings together lessons, discussions between students and teachers, and supplementary study materials (features that are often missing on most learning sites).
+We also added "social media" features, allowing users to customize their profiles, connect with others, and exchange text messages, aiming to foster a closer and more collaborative learning community.
+
 ## Technologies
 
 - **Back-end:** PHP
